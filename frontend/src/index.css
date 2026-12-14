@@ -166,7 +166,7 @@ img { max-width: 100%; display: block; }
   color: grey;
 }
 @media (max-width: 560px) {
-  .hero h1 { font-size: 1.7rem; }
+  .hero h1 { font-size: 15px; }
   .detail-body h1 { font-size: 1.5rem; }
   .form-card { padding: 20px; }
   .detail-body { padding: 18px; }
